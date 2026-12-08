@@ -7,6 +7,8 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Hangghost/Exocortex/pulls)
 &nbsp;&nbsp;[🇹🇼 中文版](README.zh-TW.md)
 
+> **📦 This repository is archived.** Exocortex now lives on as a shared engine: **[Hangghost/exocortex-engine](https://github.com/Hangghost/exocortex-engine)** (Apache-2.0). This template stays here, read-only, for reference. New development happens in the engine.
+
 Exocortex is an open-core template for building a personalized AI agent system. It gives your AI (Claude, Cursor, etc.) persistent memory, structured context, and a self-evolving knowledge system — without locking you into any specific platform or vector database.
 
 ---
@@ -255,4 +257,4 @@ Before contributing, read `rules/ARCHITECTURE.md` for the system design principl
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
