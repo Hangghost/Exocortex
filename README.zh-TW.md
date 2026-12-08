@@ -7,6 +7,8 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Hangghost/Exocortex/pulls)
 &nbsp;&nbsp;[🌐 English](README.md)
 
+> **📦 本 repo 已封存。** Exocortex 已改為共用引擎：**[Hangghost/exocortex-engine](https://github.com/Hangghost/exocortex-engine)**（Apache-2.0）。本模板保留為唯讀參考，新的開發都在引擎進行。
+
 Exocortex 是一個開源核心模板，用於建構個人化 AI agent 系統。它讓你的 AI（Claude、Cursor 等）擁有持久記憶、結構化上下文，以及一個自我演化的知識系統——不綁定任何特定平台或向量資料庫。
 
 ---
@@ -253,4 +255,4 @@ Observer-Reflector pipeline 是記憶鞏固機制——就像睡眠對人類記�
 
 ## 授權
 
-MIT
+MIT，條文見 [LICENSE](LICENSE)。
